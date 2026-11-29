@@ -1,8 +1,8 @@
 <div align="center">
 
-# Straw Hat Pirates
+# Q-Day Time Machine
 
-**VTU-QFF-HC-0106** &nbsp;|&nbsp; Tier: **Online**
+**Post-Quantum Cryptography Readiness** &nbsp;|&nbsp; **Team Straw Hat Pirates**
 
 </div>
 
@@ -13,11 +13,8 @@
 | | |
 | :--- | :--- |
 | **Team** | Straw Hat Pirates |
-| **Team ID** | VTU-QFF-HC-0106 |
-| **Tier** | Online |
-| **Repository** | [vtu-hc-straw-hat-pirates](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates.git) |
-| **Organisation** | [vtu-qiskit-fall-fest-2026](https://github.com/vtu-qiskit-fall-fest-2026) |
-| **Event** | VTU-QFF Hackathon — VTU-Qiskit Fall Fest 2026 |
+| **Authors** | Raunak Kumar Gupta, Krish Jain |
+| **Repository** | [q-day-time-machine](https://github.com/Raunakg2005/q-day-time-machine.git) |
 
 </div>
 
@@ -94,11 +91,11 @@ the quantum/ML technique you are applying.
 
 **[🌐 Try it live](https://qdaytimemachine.vercel.app)** &nbsp;·&nbsp;
 **[▶ Watch the demo video](https://youtu.be/nhXP6QLFjoU)** (6:44, product demo plus a technical deep-dive) &nbsp;·&nbsp;
-**[Presentation (PPTX)](docs/Q-Day_Time_Machine_VTU-QFF-HC-0106.pptx)** &nbsp;·&nbsp;
+**[Presentation (PPTX)](docs/Q-Day_Time_Machine.pptx)** &nbsp;·&nbsp;
 **[Documentation](https://qday-time-machine.readthedocs.io/)** &nbsp;·&nbsp;
 **[Full hardware results](docs/RESULTS.md)**
 
-[![CI](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/actions/workflows/ci.yml/badge.svg)](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/actions/workflows/ci.yml)
+[![CI](https://github.com/Raunakg2005/q-day-time-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/Raunakg2005/q-day-time-machine/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/qday-time-machine)](https://pypi.org/project/qday-time-machine/)
 
 </div>
@@ -381,7 +378,7 @@ paper's "under one million" at its assumed 10⁻³. Toffoli gates count as 6 CNO
 ## 📁 Project Structure
 
 ```text
-vtu-hc-straw-hat-pirates/
+q-day-time-machine/
 ├── README.md              # This file
 ├── DEMO_VIDEO.md          # YouTube link to the demo video
 ├── Deployed_Project_Link.md  # URL of the live deployment
@@ -424,8 +421,8 @@ vtu-hc-straw-hat-pirates/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates.git
-cd vtu-hc-straw-hat-pirates
+git clone https://github.com/Raunakg2005/q-day-time-machine.git
+cd q-day-time-machine
 ```
 
 ### 2. Create a virtual environment
@@ -507,9 +504,6 @@ pytest -m network                             # 2 live checks against our own si
 
 ## 🔁 How to Push Code
 
-> Full walkthrough: **[Git & Collaboration Handbook](../vtu-hc-guide-git-and-collaboration)** — collaboration
-> workflow, branches, pull requests, reviews and conflict resolution.
-
 ### Configure Git (first time only)
 
 ```bash
@@ -535,7 +529,7 @@ git commit -m "feat: add variational circuit for the search problem"
 git push -u origin feature/my-task
 
 # 5. Open a Pull Request on GitHub and request a review
-#    https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/compare/main...feature/my-task
+#    https://github.com/Raunakg2005/q-day-time-machine/compare/main...feature/my-task
 
 # 6. After approval, merge into main
 git checkout main
@@ -594,7 +588,7 @@ git pull --rebase       # update your branch on top of main
 | :--- | :--- |
 | 🌐 Live app | https://qdaytimemachine.vercel.app ([Deployed_Project_Link.md](Deployed_Project_Link.md)) |
 | 🎬 Demo video | https://youtu.be/nhXP6QLFjoU ([DEMO_VIDEO.md](DEMO_VIDEO.md)) |
-| 📊 Presentation | [docs/Q-Day_Time_Machine_VTU-QFF-HC-0106.pptx](docs/Q-Day_Time_Machine_VTU-QFF-HC-0106.pptx) |
+| 📊 Presentation | [docs/Q-Day_Time_Machine.pptx](docs/Q-Day_Time_Machine.pptx) |
 | 📘 Project documentation | https://qday-time-machine.readthedocs.io/ |
 | 📦 PyPI package | https://pypi.org/project/qday-time-machine/ |
 | 🧪 Full hardware results | [docs/RESULTS.md](docs/RESULTS.md) |
@@ -605,9 +599,6 @@ git pull --rebase       # update your branch on top of main
 | 🗺️ IBM Quantum roadmap | https://www.ibm.com/roadmaps/quantum/ |
 | 🔐 NIST post-quantum standards | [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final) (ML-KEM), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final) (ML-DSA), [IR 8547](https://csrc.nist.gov/pubs/ir/8547/ipd) (draft) |
 | 🧾 CycloneDX 1.6 (CBOM) | https://cyclonedx.org/docs/1.6/json/ |
-| 🔁 Git & collaboration handbook | [Git & Collaboration Handbook](../vtu-hc-guide-git-and-collaboration) |
-| ❓ Problem statements, solutions & terms | [Problem Statements, Solutions & Terms](../vtu-hc-guide-problem-and-solution) |
-| 📄 README writing guide | [README Guide & Template](../vtu-hc-guide-readme-template) |
 | ⚛️ Qiskit documentation | https://docs.quantum.ibm.com/ |
 | ⚛️ Qiskit Runtime & primitives | https://quantum.cloud.ibm.com/docs/ |
 | 🧪 Qiskit Aer simulator | https://docs.quantum.ibm.com/guides/simulator |
@@ -625,9 +616,8 @@ Released under the [MIT License](LICENSE). See `LICENSE` for details.
 
 <div align="center">
 
-**Straw Hat Pirates** · Team ID `VTU-QFF-HC-0106` · Tier `Online`
-· Built with ⚛️ Qiskit for the VTU-QFF Hackathon
+**Straw Hat Pirates** · Built with ⚛️ Qiskit
 
-[⬆ Back to Top](#straw-hat-pirates)
+[⬆ Back to Top](#q-day-time-machine)
 
 </div>

@@ -1,6 +1,6 @@
 # Demo video
 
-**Q-Day Time Machine** · Team Straw Hat Pirates · `VTU-QFF-HC-0106`
+**Q-Day Time Machine** · Team Straw Hat Pirates
 
 **YouTube:** https://youtu.be/nhXP6QLFjoU
 

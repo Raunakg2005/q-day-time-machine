@@ -1,4 +1,4 @@
-# Palette and shapes follow the Qiskit Fall Fest 2026 (VTU) site design tokens.
+# Palette and shapes follow the Q-Day Time Machine design tokens.
 [theme]
 base = "light"
 primaryColor = "#e85291"

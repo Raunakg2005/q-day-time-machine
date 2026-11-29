@@ -22,8 +22,8 @@ Requirements: **Python 3.11 or newer**, and the **OpenSSL 3.x** command-line too
 report the group).
 
 ```bash
-git clone https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates.git
-cd vtu-hc-straw-hat-pirates
+git clone https://github.com/Raunakg2005/q-day-time-machine.git
+cd q-day-time-machine
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
