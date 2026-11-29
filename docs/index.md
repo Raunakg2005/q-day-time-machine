@@ -13,7 +13,7 @@ real IBM quantum hardware, and get the post-quantum fix.</strong></p>
 [Try it live](https://qdaytimemachine.vercel.app){ .md-button .md-button--primary }
 [Get started](USER_GUIDE.md#install){ .md-button }
 [Watch the demo](https://youtu.be/nhXP6QLFjoU){ .md-button }
-[View on GitHub](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates){ .md-button }
+[View on GitHub](https://github.com/Raunakg2005/q-day-time-machine){ .md-button }
 
 </div>
 
@@ -80,4 +80,4 @@ error-correction threshold**, where no amount of hardware helps. See [Methods](m
 - **[Architecture](ARCHITECTURE.md):** how the code is organised and why.
 - **[API reference](api.md):** use `qday` from Python.
 
-Built by **Team Straw Hat Pirates** (Raunak Kumar Gupta, Krish Jain) for the VTU-QFF Hackathon, Qiskit Fall Fest 2026.
+Built by **Team Straw Hat Pirates** (Raunak Kumar Gupta, Krish Jain).

@@ -2,10 +2,10 @@ site_name: Q-Day Time Machine
 site_description: Find the cryptography a quantum computer will break, see when it breaks, and get the post-quantum fix.
 site_author: Raunak Kumar Gupta, Krish Jain
 site_url: https://qday-time-machine.readthedocs.io/
-repo_url: https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates
-repo_name: vtu-hc-straw-hat-pirates
+repo_url: https://github.com/Raunakg2005/q-day-time-machine
+repo_name: q-day-time-machine
 edit_uri: edit/main/docs/
-copyright: MIT License · Team Straw Hat Pirates · Qiskit Fall Fest 2026
+copyright: MIT License · Team Straw Hat Pirates
 
 docs_dir: docs
 exclude_docs: |
@@ -64,7 +64,7 @@ extra_css:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates
+      link: https://github.com/Raunakg2005/q-day-time-machine
     - icon: fontawesome/brands/python
       link: https://pypi.org/project/qday-time-machine/
     - icon: fontawesome/brands/youtube

@@ -51,12 +51,12 @@ dev = ["pytest>=8.0", "pytest-cov>=5", "hypothesis>=6.100", "ruff>=0.5"]
 qday = "qday.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates"
+Homepage = "https://github.com/Raunakg2005/q-day-time-machine"
 Documentation = "https://qday-time-machine.readthedocs.io/"
-Source = "https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates"
+Source = "https://github.com/Raunakg2005/q-day-time-machine"
 Demo = "https://youtu.be/nhXP6QLFjoU"
 Changelog = "https://qday-time-machine.readthedocs.io/en/latest/changelog/"
-Issues = "https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/issues"
+Issues = "https://github.com/Raunakg2005/q-day-time-machine/issues"
 
 [tool.setuptools.packages.find]
 include = ["qday*"]

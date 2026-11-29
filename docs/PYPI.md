@@ -2,8 +2,8 @@
 
 [![PyPI](https://img.shields.io/pypi/v/qday-time-machine)](https://pypi.org/project/qday-time-machine/)
 [![Python](https://img.shields.io/pypi/pyversions/qday-time-machine)](https://pypi.org/project/qday-time-machine/)
-[![License: MIT](https://img.shields.io/pypi/l/qday-time-machine)](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/blob/main/LICENSE)
-[![CI](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/actions/workflows/ci.yml/badge.svg)](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/pypi/l/qday-time-machine)](https://github.com/Raunakg2005/q-day-time-machine/blob/main/LICENSE)
+[![CI](https://github.com/Raunakg2005/q-day-time-machine/actions/workflows/ci.yml/badge.svg)](https://github.com/Raunakg2005/q-day-time-machine/actions/workflows/ci.yml)
 
 **Find the cryptography a quantum computer will break, see *when* it breaks, and get the post-quantum fix.**
 
@@ -12,11 +12,11 @@ logins, payments and signatures, and attackers can record encrypted traffic now 
 you **which of your systems break first, in what year, and whether the data you send today is already at risk**,
 then gives you the replacement.
 
-![Q-Day Time Machine: each ring is one year on IBM's quantum roadmap, green while safe and pink once breakable](https://raw.githubusercontent.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/main/docs/screenshots/landing.jpg)
+![Q-Day Time Machine: each ring is one year on IBM's quantum roadmap, green while safe and pink once breakable](https://raw.githubusercontent.com/Raunakg2005/q-day-time-machine/main/docs/screenshots/landing.jpg)
 
 **[Documentation](https://qday-time-machine.readthedocs.io/)** ·
 **[Demo video, with a technical deep-dive](https://youtu.be/nhXP6QLFjoU)** ·
-**[Source, dashboard and hardware results](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates)**
+**[Source, dashboard and hardware results](https://github.com/Raunakg2005/q-day-time-machine)**
 
 ## Features
 
@@ -124,9 +124,9 @@ The attacks were run on **ibm_fez, ibm_kingston and ibm_marrakesh**: 45 / 45 val
 passed 24 / 24 tests with pass rules fixed in code before the runs. From those runs we measured an error of about
 3 × 10⁻³ per two-qubit gate on the best qubits, which means breaking RSA-2048 on today's hardware would take about
 4 million physical qubits rather than the published estimate's under 1 million.
-[Full results and job IDs](https://github.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/blob/main/docs/RESULTS.md).
+[Full results and job IDs](https://github.com/Raunakg2005/q-day-time-machine/blob/main/docs/RESULTS.md).
 
-![Shor's algorithm factoring 15 on ibm_marrakesh](https://raw.githubusercontent.com/vtu-qiskit-fall-fest-2026/vtu-hc-straw-hat-pirates/main/docs/screenshots/hardware-proof.jpg)
+![Shor's algorithm factoring 15 on ibm_marrakesh](https://raw.githubusercontent.com/Raunakg2005/q-day-time-machine/main/docs/screenshots/hardware-proof.jpg)
 
 ## Limitations
 
@@ -136,6 +136,5 @@ proof that the code path is reachable. Only scan systems you own or are authoris
 
 ## About
 
-Built by **Team Straw Hat Pirates** (Raunak Kumar Gupta, Krish Jain) for the VTU-QFF Hackathon, Qiskit Fall Fest
-2026. Uses Qiskit, Qiskit Aer, Qiskit IBM Runtime, [quantum-debugger](https://pypi.org/project/quantum-debugger/),
+Built by **Team Straw Hat Pirates** (Raunak Kumar Gupta, Krish Jain). Uses Qiskit, Qiskit Aer, Qiskit IBM Runtime, [quantum-debugger](https://pypi.org/project/quantum-debugger/),
 cryptography, kyber-py and dilithium-py. MIT licensed.

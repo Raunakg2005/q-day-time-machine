@@ -1,6 +1,6 @@
 # Deployed Project Link
 
-**Q-Day Time Machine** · Team Straw Hat Pirates · `VTU-QFF-HC-0106`
+**Q-Day Time Machine** · Team Straw Hat Pirates
 
 **Live app:** https://qdaytimemachine.vercel.app
 
